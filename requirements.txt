@@ -1,0 +1,8 @@
+torch
+transformers
+requests
+pandas
+numpy
+matplotlib
+scipy
+python-dotenv
